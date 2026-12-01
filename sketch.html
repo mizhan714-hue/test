@@ -170,8 +170,8 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 <nav class="st-nav" data-studio="nav">
   <div class="st-nav-in">
     <a class="st-nav-a" href="index.html">학교 생활 노트</a>
-    <a class="st-nav-a is-on" href="sketch.html">할 일  낙서</a>
-    <a class="st-nav-a" href="think.html">활동 고민 노트</a>
+    <a class="st-nav-a is-on" href="sketch.html">sketch</a>
+    <a class="st-nav-a" href="think.html">think</a>
   </div>
 </nav>
 
@@ -179,31 +179,31 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
   <h1 class="st-h">할 일  낙서</h1>
   
   <div class="st-dset">
-    <form class="st-sec st-dform" data-st="dform" data-tab="건의함" data-api="https://script.google.com/macros/s/AKfycbyY4aEwpmgjHT4_Ofu6BEnHI3OrUNpfkWGLkRpb0O5peJmo-cwYrdog_5od_YQlLWTB/exec">
+    <form class="st-sec st-dform" data-st="dform" data-tab="아이디어 목록" data-api="https://script.google.com/macros/s/AKfycbyY4aEwpmgjHT4_Ofu6BEnHI3OrUNpfkWGLkRpb0O5peJmo-cwYrdog_5od_YQlLWTB/exec">
       <h2 class="st-h">할 일 아이디어</h2>
       <div class="st-fl" role="radiogroup" aria-label="분류" data-kind="chips">
         <span>분류</span>
         <div class="st-rg">
-          <label><input type="radio" name="분류" value="시설" required=""><span>국어</span></label>
-          <label><input type="radio" name="분류" value="급식" required=""><span>수학</span></label>
-          <label><input type="radio" name="분류" value="행사" required=""><span>영어</span></label>
-          <label><input type="radio" name="분류" value="규칙" required=""><span>탐구</span></label>
+          <label><input type="radio" name="분류" value="국어" required=""><span>국어</span></label>
+          <label><input type="radio" name="분류" value="수학" required=""><span>수학</span></label>
+          <label><input type="radio" name="분류" value="영어" required=""><span>영어</span></label>
+          <label><input type="radio" name="분류" value="탐구" required=""><span>탐구</span></label>
           <label><input type="radio" name="분류" value="기타" required=""><span>기타</span></label>
         </div>
       </div>
       <label class="st-fl"><span>내용</span><textarea name="내용" required="" maxlength="500"></textarea></label>
-      <label class="st-fl"><span>필요성</span><select name="연락처" data-kind="rating"><option value="5">★★★★★ (5)</option><option value="4">★★★★☆ (4)</option><option value="3">★★★☆☆ (3)</option><option value="2">★★☆☆☆ (2)</option><option value="1">★☆☆☆☆ (1)</option></select></label>
+      <label class="st-fl"><span>필요성</span><select name="필요성" data-kind="rating"><option value="5">★★★★★ (5)</option><option value="4">★★★★☆ (4)</option><option value="3">★★★☆☆ (3)</option><option value="2">★★☆☆☆ (2)</option><option value="1">★☆☆☆☆ (1)</option></select></label>
       <button class="st-btn st-sub" type="submit">저장하기</button>
       <p class="st-fmsg" aria-live="polite"></p>
     </form>
-    <section class="st-sec st-dlist" data-st="dlist" data-tab="건의함" data-api="https://script.google.com/macros/s/AKfycbyY4aEwpmgjHT4_Ofu6BEnHI3OrUNpfkWGLkRpb0O5peJmo-cwYrdog_5od_YQlLWTB/exec" data-show="분류,내용,createdAt" data-view="card" data-sort="createdAt" data-desc="1" data-limit="20" data-filter="분류">
+    <section class="st-sec st-dlist" data-st="dlist" data-tab="아이디어 목록" data-api="https://script.google.com/macros/s/AKfycbyY4aEwpmgjHT4_Ofu6BEnHI3OrUNpfkWGLkRpb0O5peJmo-cwYrdog_5od_YQlLWTB/exec" data-show="분류,내용,createdAt" data-view="card" data-sort="createdAt" data-desc="1" data-limit="20" data-filter="분류">
       <div class="st-dl-top">
         <h2 class="st-h">아이디어 목록</h2>
         <button class="st-dl-rf" type="button">↻ 새로고침</button>
       </div>
       <div class="st-dl-out" aria-live="polite"></div>
     </section>
-    <section class="st-sec st-dstat" data-st="dstat" data-tab="건의함" data-api="https://script.google.com/macros/s/AKfycbyY4aEwpmgjHT4_Ofu6BEnHI3OrUNpfkWGLkRpb0O5peJmo-cwYrdog_5od_YQlLWTB/exec" data-calc="count" data-field="분류" data-unit="개">
+    <section class="st-sec st-dstat" data-st="dstat" data-tab="아이디어 목록" data-api="https://script.google.com/macros/s/AKfycbyY4aEwpmgjHT4_Ofu6BEnHI3OrUNpfkWGLkRpb0O5peJmo-cwYrdog_5od_YQlLWTB/exec" data-calc="count" data-field="분류" data-unit="개">
       <h2 class="st-h">분류별 아이디어 수</h2>
       <div class="st-ds-out" aria-live="polite"></div>
     </section>
